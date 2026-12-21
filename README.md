@@ -48,7 +48,7 @@ Here are the steps for installing and running the task:
 1. Go to [Releases](https://github.com/Vieju17/SelfPaced_Reading_Task/releases) and select the **latest version**.
 2. Download the zip file called _Source code_.
 3. Unzip the file and save the contents to your preferred destination.
-4. Right-click on the file named _index.html_, select _Open with..._ and then select _Google Chrome_. The task should now open on your navigator and you should be able to proceed.
+4. Right-click on the file named _index.html_, select _Open with..._ and then select _Google Chrome_. The task should now open on your browser and you should be able to proceed.
 5. Once the task has finished, press "o" to download the data locally.
 
 ⚠️ **_Either way, it is strongly recommended to run the experiment on Google Chrome, as other web browsers might render it differently and cause visual artifacts, or worse._**
