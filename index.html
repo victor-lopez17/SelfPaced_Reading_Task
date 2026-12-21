@@ -341,7 +341,7 @@
     // Trial Procedure
     var trial_procedure = {
       timeline: [trial, trial_question_node],
-      timeline_variables: demo,
+      timeline_variables: item_list,
     };
     timeline.push(trial_procedure);
 
@@ -446,7 +446,7 @@
       },
     };
 
-    jsPsych.run(timeline);
-    //jsPsych.simulate(timeline, "data-only", simulation_options);
+    // jsPsych.run(timeline);
+    jsPsych.simulate(timeline, "data-only", simulation_options);
   </script>
 </html>
