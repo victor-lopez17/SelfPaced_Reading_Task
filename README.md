@@ -54,15 +54,15 @@ Here are the steps for installing and running the task:
 ⚠️ **_Either way, it is strongly recommended to run the experiment on Google Chrome, as other web browsers might render it differently and cause visual artifacts, or worse._**
 
 ## 5. Understanding the File
-Many of the columns that are included in the resulting .csv file are redundant or unnecessary. However, here are the few worth understanding and what they entail:
+Some of the columns that are included in the resulting .csv file are redundant or unnecessary. However, here are a few worth understanding:
 1. **rt**: holds the reaction times in milliseconds from the start to the end of each  trial/row. 
 2. **part_id**: holds the participant's ID number. 
-3. **task**: holds the task type. There's _item_ for the self-paced segments and _question_ for the control questions. 
+3. **task**: holds the task type. There's `item` for the self-paced segments and `question` for the control questions. 
 4. **item_id**: holds the item's ID number. 
 5. **item_list**: holds the list that was used during that session (if any). 
-6. **item_type**: holds the item type. There's *pr_item* for practice items, *exp_item* for experimental items and *fill_item* for filler items. 
-7. **segment**: holds the segment number. From _s0_, where there is no segment presented, to _s5_, the final segment. 
-8. **clause_type**: holds the clause type. There's _or_ for object relatives and _sr_ for subject relatives. 
-9. **number**: holds the number combination. There's _ss_ for singular-singular, _pp_ for plural-plural, _sp_ for plural-singular and _ps_ for plural-singular. 
+6. **item_type**: holds the item type. There's `pr_item` for practice items, `exp_item` for experimental items and *fill_item* for filler items. 
+7. **segment**: holds the segment number. From `s0`, where there is no segment presented, to `s5`, the final segment. 
+8. **clause_type**: holds the clause type. There's `or` for object relatives and `sr` for subject relatives. 
+9. **number**: holds the number combination. There's `ss` for singular-singular, `pp` for plural-plural, `sp` for plural-singular and `ps` for plural-singular. 
 10. **correct_answer** and **part_answer**: only in question trials, they hold the expected answer and the participant's actual answer, respectively. 
-11. **correct**: holds a value that indicates whether the participant answered the question correctly (_1_) or incorrectly (_0_). 
+11. **correct**: holds a value that indicates whether the participant answered the question correctly (`1`) or incorrectly (`0`). 

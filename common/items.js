@@ -1,135 +1,439 @@
-// Temporary Items For Demonstration Purposes
+// New Experimental Items (Only 2, No fillers, No questions, No randomization)
 var item_list = [
   {
-    // Subject Relative - No Question
-    s0: '<p class="trial-stimulus">_________ | ____ | _______ | _________ | ____</p>',
-    s1: '<p class="trial-stimulus">The zebra | ____ | _______ | _________ | ____</p>',
-    s2: '<p class="trial-stimulus">_________ | that | _______ | _________ | ____</p>',
-    s3: '<p class="trial-stimulus">_________ | ____ | follows | _________ | ____</p>',
-    s4: '<p class="trial-stimulus">_________ | ____ | _______ | the horse | ____</p>',
-    s5: '<p class="trial-stimulus">_________ | ____ | _______ | _________ | runs</p>',
-    item_type: "exp_item",
-    clause_type: "sr",
-    number: "ss",
-    question: false,
-    correct_answer: 1,
-    item_list: "demo",
-    item_id: 4,
-  },
-  {
-    // Subject Relative - Question
-    s0: '<p class="trial-stimulus">________ | ____ | ____ | ________ | ___</p>',
-    s1: '<p class="trial-stimulus">The dogs | ____ | ____ | ________ | ___</p>',
-    s2: '<p class="trial-stimulus">________ | that | ____ | ________ | ___</p>',
-    s3: '<p class="trial-stimulus">________ | ____ | push | ________ | ___</p>',
-    s4: '<p class="trial-stimulus">________ | ____ | ____ | the cats | ___</p>',
-    s5: '<p class="trial-stimulus">________ | ____ | ____ | ________ | cry</p>',
-    item_type: "exp_item",
-    clause_type: "sr",
-    number: "pp",
-    question: `<div class='container trial-question'>
-      <h2 class='trial-question-header'>Who cries?</h2>
-      <div>
-        <div class='container'>
-          <h2 class='trial-question-answer'>The dogs</h2>
-          <h2 class='trial-question-key'>F</h2>
-        </div>
-        <div class='container'>
-          <h2 class='trial-question-answer'>The cats</h2>
-          <h2 class='trial-question-key'>J</h2>
-        </div>
-      </div>
-    </div>`,
-    correct_answer: "f",
-    item_list: "demo",
-    item_id: 7,
-  },
-  {
-    // Filler - Question
-    s0: '<p class="trial-stimulus">__________ | ___ | ______ | __________ | _______</p>',
-    s1: '<p class="trial-stimulus">The singer | ___ | ______ | __________ | _______</p>',
-    s2: '<p class="trial-stimulus">__________ | who | ______ | __________ | _______</p>',
-    s3: '<p class="trial-stimulus">__________ | ___ | throws | __________ | _______</p>',
-    s4: '<p class="trial-stimulus">__________ | ___ | ______ | the guitar | _______</p>',
-    s5: '<p class="trial-stimulus">__________ | ___ | ______ | __________ | screams</p>',
-    item_type: "fill_item",
-    clause_type: "sr",
-    number: "ss",
-    question: `<div class='container trial-question'>
-      <h2 class='trial-question-header'>Does the singer scream?</h2>
-      <div>
-        <div class='container'>
-          <h2 class='trial-question-answer'>No</h2>
-          <h2 class='trial-question-key'>F</h2>
-        </div>
-        <div class='container'>
-          <h2 class='trial-question-answer'>Yes</h2>
-          <h2 class='trial-question-key'>J</h2>
-        </div>
-      </div>
-    </div>`,
-    correct_answer: "j",
-    item_list: "demo",
-    item_id: 9,
-  },
-  {
-    // Object Relative - No Question
-    s0: '<p class="trial-stimulus">_______ | ____ | _______ | ____ | ______</p>',
-    s1: '<p class="trial-stimulus">The cat | ____ | _______ | ____ | ______</p>',
-    s2: '<p class="trial-stimulus">_______ | that | _______ | ____ | ______</p>',
-    s3: '<p class="trial-stimulus">_______ | ____ | the dog | ____ | ______</p>',
-    s4: '<p class="trial-stimulus">_______ | ____ | _______ | hugs | ______</p>',
-    s5: '<p class="trial-stimulus">_______ | ____ | _______ | ____ | smiles</p>',
+    // Match - None - 1SS
+    s0: '<p class="trial-stimulus">_________ | ____ | _________ | ______ | ____</p>',
+    s1: '<p class="trial-stimulus">The zebra | ____ | _________ | ______ | ____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _________ | ______ | ____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the horse | ______ | ____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _________ | chased | ____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _________ | ______ | fell</p>',
     item_type: "exp_item",
     clause_type: "or",
     number: "ss",
+    overtness: "none",
     question: false,
     correct_answer: 1,
-    item_list: "demo",
-    item_id: 8,
+    item_list: null,
+    item_id: 1,
   },
   {
-    // Object Relative - Question
-    s0: '<p class="trial-stimulus">________ | ____ | _______ | ____ | _____</p>',
-    s1: '<p class="trial-stimulus">The cats | ____ | _______ | ____ | _____</p>',
-    s2: '<p class="trial-stimulus">________ | that | _______ | ____ | _____</p>',
-    s3: '<p class="trial-stimulus">________ | ____ | the dog | ____ | _____</p>',
-    s4: '<p class="trial-stimulus">________ | ____ | _______ | hugs | _____</p>',
-    s5: '<p class="trial-stimulus">________ | ____ | _______ | ____ | smile</p>',
+    // Match - None - 1PP
+    s0: '<p class="trial-stimulus">__________ | ____ | __________ | ______ | ____</p>',
+    s1: '<p class="trial-stimulus">The zebras | ____ | __________ | ______ | ____</p>',
+    s2: '<p class="trial-stimulus">__________ | that | __________ | ______ | ____</p>',
+    s3: '<p class="trial-stimulus">__________ | ____ | the horses | ______ | ____</p>',
+    s4: '<p class="trial-stimulus">__________ | ____ | __________ | chased | ____</p>',
+    s5: '<p class="trial-stimulus">__________ | ____ | __________ | ______ | fell</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "pp",
+    overtness: "none",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // Match - None - 2SS
+    s0: '<p class="trial-stimulus">_______ | ____ | __________ | ______ | ______</p>',
+    s1: '<p class="trial-stimulus">The fox | ____ | __________ | ______ | ______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | __________ | ______ | ______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | the rabbit | ______ | ______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | __________ | hugged | ______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | __________ | ______ | smiled</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ss",
+    overtness: "none",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // Match - None - 2PP
+    s0: '<p class="trial-stimulus">_________ | ____ | ___________ | ______ | ______</p>',
+    s1: '<p class="trial-stimulus">The foxes | ____ | ___________ | ______ | ______</p>',
+    s2: '<p class="trial-stimulus">_________ | that | ___________ | ______ | ______</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the rabbits | ______ | ______</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | ___________ | hugged | ______</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | ___________ | ______ | smiled</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "pp",
+    overtness: "none",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // Match - Low - 1SS
+    s0: '<p class="trial-stimulus">_________ | ____ | _________ | ______ | _____</p>',
+    s1: '<p class="trial-stimulus">The zebra | ____ | _________ | ______ | _____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _________ | ______ | _____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the horse | ______ | _____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _________ | chases | _____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _________ | ______ | falls</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ss",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // Match - Low - 1PP
+    s0: '<p class="trial-stimulus">__________ | ____ | __________ | _____ | ____</p>',
+    s1: '<p class="trial-stimulus">The zebras | ____ | __________ | _____ | ____</p>',
+    s2: '<p class="trial-stimulus">__________ | that | __________ | _____ | ____</p>',
+    s3: '<p class="trial-stimulus">__________ | ____ | the horses | _____ | ____</p>',
+    s4: '<p class="trial-stimulus">__________ | ____ | __________ | chase | ____</p>',
+    s5: '<p class="trial-stimulus">__________ | ____ | __________ | _____ | fall</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "pp",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // Match - Low - 2SS
+    s0: '<p class="trial-stimulus">_______ | ____ | __________ | ____ | ______</p>',
+    s1: '<p class="trial-stimulus">The fox | ____ | __________ | ____ | ______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | __________ | ____ | ______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | the rabbit | ____ | ______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | __________ | hugs | ______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | __________ | ____ | smiles</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ss",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // Match - Low - 2PP
+    s0: '<p class="trial-stimulus">_________ | ____ | ___________ | ___ | _____</p>',
+    s1: '<p class="trial-stimulus">The foxes | ____ | ___________ | ___ | _____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | ___________ | ___ | _____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the rabbits | ___ | _____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | ___________ | hug | _____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | ___________ | ___ | smile</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "pp",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // Match - High - 1SS
+    s0: '<p class="trial-stimulus">_________ | ____ | _________ | __________ | __________</p>',
+    s1: '<p class="trial-stimulus">The zebra | ____ | _________ | __________ | __________</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _________ | __________ | __________</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the horse | __________ | __________</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _________ | is chasing | __________</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _________ | __________ | is falling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ss",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // Match - High - 1PP
+    s0: '<p class="trial-stimulus">__________ | ____ | __________ | ___________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The zebras | ____ | __________ | ___________ | ___________</p>',
+    s2: '<p class="trial-stimulus">__________ | that | __________ | ___________ | ___________</p>',
+    s3: '<p class="trial-stimulus">__________ | ____ | the horses | ___________ | ___________</p>',
+    s4: '<p class="trial-stimulus">__________ | ____ | __________ | are chasing | ___________</p>',
+    s5: '<p class="trial-stimulus">__________ | ____ | __________ | ___________ | are falling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "pp",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // Match - High - 2SS
+    s0: '<p class="trial-stimulus">_______ | ____ | __________ | __________ | __________</p>',
+    s1: '<p class="trial-stimulus">The fox | ____ | __________ | __________ | __________</p>',
+    s2: '<p class="trial-stimulus">_______ | that | __________ | __________ | __________</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | the rabbit | __________ | __________</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | __________ | is hugging | __________</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | __________ | __________ | is smiling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ss",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // Match - High - 2PP
+    s0: '<p class="trial-stimulus">_________ | ____ | ___________ | ___________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The foxes | ____ | ___________ | ___________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_________ | that | ___________ | ___________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the rabbits | ___________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | ___________ | are hugging | ___________</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | ___________ | ___________ | are smiling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "pp",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // MismatchSP - None - 1
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | ______ | ____</p>',
+    s1: '<p class="trial-stimulus">The zebra | ____ | __________ | ______ | ____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | ______ | ____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the horses | ______ | ____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | chased | ____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | ______ | fell</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "sp",
+    overtness: "none",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // MismatchSP - None - 2
+    s0: '<p class="trial-stimulus">_______ | ____ | ___________ | ______ | ______</p>',
+    s1: '<p class="trial-stimulus">The fox | ____ | ___________ | ______ | ______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ___________ | ______ | ______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | the rabbits | ______ | ______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ___________ | hugged | ______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ___________ | ______ | smiled</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "sp",
+    overtness: "none",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // MismatchSP - Low - 1
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | _____ | _____</p>',
+    s1: '<p class="trial-stimulus">The zebra | ____ | __________ | _____ | _____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | _____ | _____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the horses | _____ | _____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | chase | _____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | _____ | falls</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "sp",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // MismatchSP - Low - 2
+    s0: '<p class="trial-stimulus">_______ | ____ | ___________ | ___ | ______</p>',
+    s1: '<p class="trial-stimulus">The fox | ____ | ___________ | ___ | ______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ___________ | ___ | ______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | the rabbits | ___ | ______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ___________ | hug | ______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ___________ | ___ | smiles</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "sp",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // MismatchSP - High - 1
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | ___________ | __________</p>',
+    s1: '<p class="trial-stimulus">The zebra | ____ | __________ | ___________ | __________</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | ___________ | __________</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the horses | ___________ | __________</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | are chasing | __________</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | ___________ | is falling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "sp",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // MismatchSP - High - 2
+    s0: '<p class="trial-stimulus">_______ | ____ | ___________ | ___________ | __________</p>',
+    s1: '<p class="trial-stimulus">The fox | ____ | ___________ | ___________ | __________</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ___________ | ___________ | __________</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | the rabbits | ___________ | __________</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ___________ | are hugging | __________</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ___________ | ___________ | is smiling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "sp",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // MismatchPS - None - 1
+    s0: '<p class="trial-stimulus">__________ | ____ | _________ | ______ | ____</p>',
+    s1: '<p class="trial-stimulus">The zebras | ____ | _________ | ______ | ____</p>',
+    s2: '<p class="trial-stimulus">__________ | that | _________ | ______ | ____</p>',
+    s3: '<p class="trial-stimulus">__________ | ____ | the horse | ______ | ____</p>',
+    s4: '<p class="trial-stimulus">__________ | ____ | _________ | chased | ____</p>',
+    s5: '<p class="trial-stimulus">__________ | ____ | _________ | ______ | fell</p>',
     item_type: "exp_item",
     clause_type: "or",
     number: "ps",
-    question: `<div class='container trial-question'>
-      <h2 class='trial-question-header'>Who smiles?</h2>
-      <div>
-        <div class='container'>
-          <h2 class='trial-question-answer'>The dog</h2>
-          <h2 class='trial-question-key'>F</h2>
-        </div>
-        <div class='container'>
-          <h2 class='trial-question-answer'>The cats</h2>
-          <h2 class='trial-question-key'>J</h2>
-        </div>
-      </div>
-    </div>`,
-    correct_answer: "j",
-    item_list: "demo",
-    item_id: 8,
+    overtness: "none",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
   },
   {
-    // Filler - No Question
-    s0: '<p class="trial-stimulus">_________ | ___ | _____ | __________ | _______</p>',
-    s1: '<p class="trial-stimulus">The woman | ___ | _____ | __________ | _______</p>',
-    s2: '<p class="trial-stimulus">_________ | who | _____ | __________ | _______</p>',
-    s3: '<p class="trial-stimulus">_________ | ___ | reads | __________ | _______</p>',
-    s4: '<p class="trial-stimulus">_________ | ___ | _____ | the letter | _______</p>',
-    s5: '<p class="trial-stimulus">_________ | ___ | _____ | __________ | screams</p>',
-    item_type: "fill_item",
-    clause_type: "sr",
-    number: "ss",
+    // MismatchPS - None - 2
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | ______ | ______</p>',
+    s1: '<p class="trial-stimulus">The foxes | ____ | __________ | ______ | ______</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | ______ | ______</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the rabbit | ______ | ______</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | hugged | ______</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | ______ | smiled</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ps",
+    overtness: "none",
     question: false,
-    correct_answer: 0,
-    item_list: "demo",
-    item_id: 12,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // MismatchPS - Low - 1
+    s0: '<p class="trial-stimulus">__________ | ____ | _________ | ______ | ____</p>',
+    s1: '<p class="trial-stimulus">The zebras | ____ | _________ | ______ | ____</p>',
+    s2: '<p class="trial-stimulus">__________ | that | _________ | ______ | ____</p>',
+    s3: '<p class="trial-stimulus">__________ | ____ | the horse | ______ | ____</p>',
+    s4: '<p class="trial-stimulus">__________ | ____ | _________ | chases | ____</p>',
+    s5: '<p class="trial-stimulus">__________ | ____ | _________ | ______ | fall</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ps",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // MismatchPS - Low - 2
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | ____ | _____</p>',
+    s1: '<p class="trial-stimulus">The foxes | ____ | __________ | ____ | _____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | ____ | _____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the rabbit | ____ | _____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | hugs | _____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | ____ | smile</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ps",
+    overtness: "low",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
+  },
+  {
+    // MismatchPS - High - 1
+    s0: '<p class="trial-stimulus">__________ | ____ | _________ | __________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The zebras | ____ | _________ | __________ | ___________</p>',
+    s2: '<p class="trial-stimulus">__________ | that | _________ | __________ | ___________</p>',
+    s3: '<p class="trial-stimulus">__________ | ____ | the horse | __________ | ___________</p>',
+    s4: '<p class="trial-stimulus">__________ | ____ | _________ | is chasing | ___________</p>',
+    s5: '<p class="trial-stimulus">__________ | ____ | _________ | __________ | are falling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ps",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 1,
+  },
+  {
+    // MismatchPS - High - 2
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | __________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The foxes | ____ | __________ | __________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | __________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | the rabbit | __________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | is hugging | ___________</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | __________ | are smiling</p>',
+    item_type: "exp_item",
+    clause_type: "or",
+    number: "ps",
+    overtness: "high",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 2,
   },
 ];
+
+  // {
+  //   s0: '<p class="trial-stimulus">________ | ____ | ____ | ________ | ___</p>',
+  //   s1: '<p class="trial-stimulus">The dogs | ____ | ____ | ________ | ___</p>',
+  //   s2: '<p class="trial-stimulus">________ | that | ____ | ________ | ___</p>',
+  //   s3: '<p class="trial-stimulus">________ | ____ | push | ________ | ___</p>',
+  //   s4: '<p class="trial-stimulus">________ | ____ | ____ | the cats | ___</p>',
+  //   s5: '<p class="trial-stimulus">________ | ____ | ____ | ________ | cry</p>',
+  //   item_type: "exp_item",
+  //   clause_type: "sr",
+  //   number: "pp",
+  //   question: `<div class='container trial-question'>
+  //     <h2 class='trial-question-header'>Who cries?</h2>
+  //     <div>
+  //       <div class='container'>
+  //         <h2 class='trial-question-answer'>The dogs</h2>
+  //         <h2 class='trial-question-key'>F</h2>
+  //       </div>
+  //       <div class='container'>
+  //         <h2 class='trial-question-answer'>The cats</h2>
+  //         <h2 class='trial-question-key'>J</h2>
+  //       </div>
+  //     </div>
+  //   </div>`,
+  //   correct_answer: "f",
+  //   item_list: "demo",
+  //   item_id: 7,
+  // },

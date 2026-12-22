@@ -96,7 +96,7 @@
         <h1>Instructions</h1>
         <p>For this task, you will be presented with sentences divided into segments. However, these segments will be initially hidden.</p>
 
-        <p>In order to complete the task, you are asked to <b>press the space bar</b> each time you are done reading each segment. This will reveal the following segment and hide the previous one. Watch the video below for clarification.</p>
+        <p>In order to complete the task, you are asked to <b>press Space Bar</b> each time you are done reading each segment. This will reveal the following segment and hide the previous one. Watch the video below for clarification.</p>
 
         <div class="instructions-video-container">
           <video src="./common/img/keyboard_animation.mp4" type="video/mp4" autoplay loop muted preload="auto"></video>
@@ -134,6 +134,7 @@
           segment: "s0",
           clause_type: jsPsych.timelineVariable("clause_type"),
           number: jsPsych.timelineVariable("number"),
+          overtness: jsPsych.timelineVariable("overtness"),
         },
       },
       {
@@ -149,6 +150,7 @@
           segment: "s1",
           clause_type: jsPsych.timelineVariable("clause_type"),
           number: jsPsych.timelineVariable("number"),
+          overtness: jsPsych.timelineVariable("overtness"),
         },
       },
       {
@@ -164,6 +166,7 @@
           segment: "s2",
           clause_type: jsPsych.timelineVariable("clause_type"),
           number: jsPsych.timelineVariable("number"),
+          overtness: jsPsych.timelineVariable("overtness"),
         },
       },
       {
@@ -179,6 +182,7 @@
           segment: "s3",
           clause_type: jsPsych.timelineVariable("clause_type"),
           number: jsPsych.timelineVariable("number"),
+          overtness: jsPsych.timelineVariable("overtness"),
         },
       },
       {
@@ -194,6 +198,7 @@
           segment: "s4",
           clause_type: jsPsych.timelineVariable("clause_type"),
           number: jsPsych.timelineVariable("number"),
+          overtness: jsPsych.timelineVariable("overtness"),
         },
       },
       {
@@ -209,6 +214,7 @@
           segment: "s5",
           clause_type: jsPsych.timelineVariable("clause_type"),
           number: jsPsych.timelineVariable("number"),
+          overtness: jsPsych.timelineVariable("overtness"),
           question: jsPsych.timelineVariable("question"),
         },
         post_trial_gap: 500,
@@ -229,6 +235,7 @@
         correct_answer: jsPsych.timelineVariable("correct_answer"),
         clause_type: jsPsych.timelineVariable("clause_type"),
         number: jsPsych.timelineVariable("number"),
+        overtness: jsPsych.timelineVariable("overtness"),
       },
       on_finish: function (data) {
         jsPsych.data.addDataToLastTrial({
@@ -269,6 +276,7 @@
           item_type: "pr_item",
           clause_type: "sr",
           number: "ss",
+          overtness: "low",
           question: false,
           correct_answer: 0,
           item_id: null,
@@ -284,6 +292,7 @@
           item_type: "pr_item",
           clause_type: "or",
           number: "ss",
+          overtness: "low",
           question: `<div class='container trial-question'>
             <h2 class='trial-question-header'>Who laughs?</h2>
             <div>
