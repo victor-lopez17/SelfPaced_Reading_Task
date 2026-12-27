@@ -96,7 +96,7 @@
         <h1>Instructions</h1>
         <p>For this task, you will be presented with sentences divided into segments. However, these segments will be initially hidden.</p>
 
-        <p>In order to complete the task, you are asked to <b>press the space bar</b> each time you are done reading each segment. This will reveal the following segment and hide the previous one. Watch the video below for clarification.</p>
+        <p>In order to complete the task, you are asked to <b>press Space Bar</b> each time you are done reading each segment. This will reveal the following segment and hide the previous one. Watch the video below for clarification.</p>
 
         <div class="instructions-video-container">
           <video src="./common/img/keyboard_animation.mp4" type="video/mp4" autoplay loop muted preload="auto"></video>
@@ -129,11 +129,10 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s0",
-          clause_type: jsPsych.timelineVariable("clause_type"),
-          number: jsPsych.timelineVariable("number"),
         },
       },
       {
@@ -144,11 +143,10 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s1",
-          clause_type: jsPsych.timelineVariable("clause_type"),
-          number: jsPsych.timelineVariable("number"),
         },
       },
       {
@@ -159,11 +157,10 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s2",
-          clause_type: jsPsych.timelineVariable("clause_type"),
-          number: jsPsych.timelineVariable("number"),
         },
       },
       {
@@ -174,11 +171,10 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s3",
-          clause_type: jsPsych.timelineVariable("clause_type"),
-          number: jsPsych.timelineVariable("number"),
         },
       },
       {
@@ -189,11 +185,10 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s4",
-          clause_type: jsPsych.timelineVariable("clause_type"),
-          number: jsPsych.timelineVariable("number"),
         },
       },
       {
@@ -204,11 +199,10 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s5",
-          clause_type: jsPsych.timelineVariable("clause_type"),
-          number: jsPsych.timelineVariable("number"),
           question: jsPsych.timelineVariable("question"),
         },
         post_trial_gap: 500,
@@ -224,11 +218,10 @@
       data: {
         task: "question",
         item_id: jsPsych.timelineVariable("item_id"),
+        condition: jsPsych.timelineVariable("condition"),
         item_list: jsPsych.timelineVariable("item_list"),
         item_type: jsPsych.timelineVariable("item_type"),
         correct_answer: jsPsych.timelineVariable("correct_answer"),
-        clause_type: jsPsych.timelineVariable("clause_type"),
-        number: jsPsych.timelineVariable("number"),
       },
       on_finish: function (data) {
         jsPsych.data.addDataToLastTrial({
@@ -267,12 +260,11 @@
           s4: '<p class="trial-stimulus">_______ | ____ | _______ | the dog | ____</p>',
           s5: '<p class="trial-stimulus">_______ | ____ | _______ | _______ | eats</p>',
           item_type: "pr_item",
-          clause_type: "sr",
-          number: "ss",
           question: false,
           correct_answer: 0,
-          item_id: null,
           item_list: null,
+          item_id: null,
+          condition: null,
         },
         {
           s0: '<p class="trial-stimulus">_________ | ____ | _________ | _____ | ______</p>',
@@ -282,8 +274,6 @@
           s4: '<p class="trial-stimulus">_________ | ____ | _________ | kicks | ______</p>',
           s5: '<p class="trial-stimulus">_________ | ____ | _________ | _____ | laughs</p>',
           item_type: "pr_item",
-          clause_type: "or",
-          number: "ss",
           question: `<div class='container trial-question'>
             <h2 class='trial-question-header'>Who laughs?</h2>
             <div>
@@ -298,8 +288,9 @@
             </div>
           </div>`,
           correct_answer: "j",
-          item_id: null,
           item_list: null,
+          item_id: null,
+          condition: null,
         },
       ],
       repetitions: 1,
@@ -446,7 +437,7 @@
       },
     };
 
-    jsPsych.run(timeline);
-    // jsPsych.simulate(timeline, "data-only", simulation_options);
+    // jsPsych.run(timeline);
+    jsPsych.simulate(timeline, "data-only", simulation_options);
   </script>
 </html>
