@@ -1,6 +1,6 @@
 # Self Paced Reading Task
 
-## ⚠️ _ _ ⚠️
+## ⚠️ _THE TASK STILL LACKS QUESTION TRIALS AND RANDOMIZATION OF ITEMS_ ⚠️
 
 ## 1. Description
 
