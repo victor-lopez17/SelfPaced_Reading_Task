@@ -129,6 +129,7 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s0",
@@ -142,6 +143,7 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s1",
@@ -155,6 +157,7 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s2",
@@ -168,6 +171,7 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s3",
@@ -181,6 +185,7 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s4",
@@ -194,6 +199,7 @@
         data: {
           task: "item",
           item_id: jsPsych.timelineVariable("item_id"),
+          condition: jsPsych.timelineVariable("condition"),
           item_list: jsPsych.timelineVariable("item_list"),
           item_type: jsPsych.timelineVariable("item_type"),
           segment: "s5",
@@ -212,6 +218,7 @@
       data: {
         task: "question",
         item_id: jsPsych.timelineVariable("item_id"),
+        condition: jsPsych.timelineVariable("condition"),
         item_list: jsPsych.timelineVariable("item_list"),
         item_type: jsPsych.timelineVariable("item_type"),
         correct_answer: jsPsych.timelineVariable("correct_answer"),
@@ -255,8 +262,9 @@
           item_type: "pr_item",
           question: false,
           correct_answer: 0,
-          item_id: null,
           item_list: null,
+          item_id: null,
+          condition: null,
         },
         {
           s0: '<p class="trial-stimulus">_________ | ____ | _________ | _____ | ______</p>',
@@ -280,8 +288,9 @@
             </div>
           </div>`,
           correct_answer: "j",
-          item_id: null,
           item_list: null,
+          item_id: null,
+          condition: null,
         },
       ],
       repetitions: 1,

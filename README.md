@@ -41,6 +41,7 @@ Some of the columns that are included in the resulting .csv file are redundant o
 2. **part_id**: holds the participant's ID number. 
 3. **task**: holds the task type. There's `item` for the self-paced segments and `question` for the control questions. 
 4. **item_id**: holds the item's ID number. 
+4. **condition**: holds the condition code in which each item is presented.
 5. **item_list**: holds the list that was used during that session (if any). 
 6. **item_type**: holds the item type. There's `pr_item` for practice items, `exp_item` for experimental items and `fill_item` for filler items. 
 7. **segment**: holds the segment number. From `s0`, where there is no segment presented, to `s5`, the final segment. 

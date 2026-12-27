@@ -1,6 +1,7 @@
 // New Experimental Items (No fillers, No questions, No randomization)
 var item_list = [
   {
+    // Experimental Items
     // Match - None - 1SS
     s0: '<p class="trial-stimulus">_________ | ____ | _________ | ______ | ____</p>',
     s1: '<p class="trial-stimulus">The zebra | ____ | _________ | ______ | ____</p>',
@@ -12,7 +13,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1a",
+    item_id: 1,
+    condition: "a"
   },
   {
     // Match - None - 2PP
@@ -26,7 +28,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2a",
+    item_id: 2,
+    condition: "a"
   },
   {
     // Match - None - 3SS
@@ -40,7 +43,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3a",
+    item_id: 3,
+    condition: "a"
   },
   {
     // Match - None - 4PP
@@ -54,7 +58,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4a",
+    item_id: 4,
+    condition: "a"
   },
   {
     // Match - None - 5SS
@@ -68,7 +73,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5a",
+    item_id: 5,
+    condition: "a"
   },
   {
     // Match - None - 6PP
@@ -82,7 +88,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6a",
+    item_id: 6,
+    condition: "a"
   },
   {
     // Match - Low - 1PP
@@ -96,7 +103,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1b",
+    item_id: 1,
+    condition: "b"
   },
   {
     // Match - Low - 2SS
@@ -110,7 +118,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2b",
+    item_id: 2,
+    condition: "b"
   },
   {
     // Match - Low - 3PP
@@ -124,7 +133,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3b",
+    item_id: 3,
+    condition: "b"
   },
   {
     // Match - Low - 4SS
@@ -138,7 +148,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4b",
+    item_id: 4,
+    condition: "b"
   },
   {
     // Match - Low - 5PP
@@ -152,7 +163,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5b",
+    item_id: 5,
+    condition: "b"
   },
   {
     // Match - Low - 6SS
@@ -166,7 +178,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6b",
+    item_id: 6,
+    condition: "b"
   },
   {
     // Match - High - 1SS
@@ -180,7 +193,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1c",
+    item_id: 1,
+    condition: "c"
   },
   {
     // Match - High - 2PP
@@ -194,7 +208,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2c",
+    item_id: 2,
+    condition: "c"
   },
   {
     // Match - High - 3SS
@@ -208,7 +223,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3c",
+    item_id: 3,
+    condition: "c"
   },
   {
     // Match - High - 4PP
@@ -222,7 +238,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4c",
+    item_id: 4,
+    condition: "c"
   },
   {
     // Match - High - 5SS
@@ -236,7 +253,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5c",
+    item_id: 5,
+    condition: "c"
   },
   {
     // Match - High - 6PP
@@ -250,7 +268,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6c",
+    item_id: 6,
+    condition: "c"
   },
   {
     // MismatchSP - None - 1
@@ -264,7 +283,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1d",
+    item_id: 1,
+    condition: "d"
   },
   {
     // MismatchSP - None - 2
@@ -278,7 +298,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2d",
+    item_id: 2,
+    condition: "d"
   },
   {
     // MismatchSP - None - 3
@@ -292,7 +313,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3d",
+    item_id: 3,
+    condition: "d"
   },
   {
     // MismatchSP - None - 4
@@ -306,7 +328,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4d",
+    item_id: 4,
+    condition: "d"
   },
   {
     // MismatchSP - None - 5
@@ -320,7 +343,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5d",
+    item_id: 5,
+    condition: "d"
   },
   {
     // MismatchSP - None - 6
@@ -334,7 +358,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6d",
+    item_id: 6,
+    condition: "d"
   },
   {
     // MismatchSP - Low - 1
@@ -348,7 +373,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1e",
+    item_id: 1,
+    condition: "e"
   },
   {
     // MismatchSP - Low - 2
@@ -362,7 +388,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2e",
+    item_id: 2,
+    condition: "e"
   },
   {
     // MismatchSP - Low - 3
@@ -376,7 +403,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3e",
+    item_id: 3,
+    condition: "e"
   },
   {
     // MismatchSP - Low - 4
@@ -390,7 +418,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4e",
+    item_id: 4,
+    condition: "e"
   },
   {
     // MismatchSP - Low - 5
@@ -404,7 +433,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5e",
+    item_id: 5,
+    condition: "e"
   },
   {
     // MismatchSP - Low - 6
@@ -418,7 +448,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6e",
+    item_id: 6,
+    condition: "e"
   },
   {
     // MismatchSP - High - 1
@@ -432,7 +463,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1f",
+    item_id: 1,
+    condition: "f"
   },
   {
     // MismatchSP - High - 2
@@ -446,7 +478,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2f",
+    item_id: 2,
+    condition: "f"
   },
   {
     // MismatchSP - High - 3
@@ -460,7 +493,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3f",
+    item_id: 3,
+    condition: "f"
   },
   {
     // MismatchSP - High - 4
@@ -474,7 +508,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4f",
+    item_id: 4,
+    condition: "f"
   },
   {
     // MismatchSP - High - 5
@@ -488,7 +523,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5f",
+    item_id: 5,
+    condition: "f"
   },
   {
     // MismatchSP - High - 6
@@ -502,7 +538,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6f",
+    item_id: 6,
+    condition: "f"
   },
   {
     // MismatchPS - None - 1
@@ -516,7 +553,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1g",
+    item_id: 1,
+    condition: "g"
   },
   {
     // MismatchPS - None - 2
@@ -530,7 +568,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2g",
+    item_id: 2,
+    condition: "g"
   },
   {
     // MismatchPS - None - 3
@@ -544,7 +583,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3g",
+    item_id: 3,
+    condition: "g"
   },
   {
     // MismatchPS - None - 4
@@ -558,7 +598,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4g",
+    item_id: 4,
+    condition: "g"
   },
   {
     // MismatchPS - None - 5
@@ -572,7 +613,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5g",
+    item_id: 5,
+    condition: "g"
   },
   {
     // MismatchPS - None - 6
@@ -586,7 +628,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6g",
+    item_id: 6,
+    condition: "g"
   },
   {
     // MismatchPS - Low - 1
@@ -600,7 +643,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1h",
+    item_id: 1,
+    condition: "h"
   },
   {
     // MismatchPS - Low - 2
@@ -614,7 +658,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2h",
+    item_id: 2,
+    condition: "h"
   },
   {
     // MismatchPS - Low - 3
@@ -628,7 +673,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3h",
+    item_id: 3,
+    condition: "h"
   },
   {
     // MismatchPS - Low - 4
@@ -642,7 +688,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4h",
+    item_id: 4,
+    condition: "h"
   },
   {
     // MismatchPS - Low - 5
@@ -656,7 +703,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5h",
+    item_id: 5,
+    condition: "h"
   },
   {
     // MismatchPS - Low - 6
@@ -670,7 +718,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6h",
+    item_id: 6,
+    condition: "h"
   },
   {
     // MismatchPS - High - 1
@@ -684,7 +733,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "1i",
+    item_id: 1,
+    condition: "i"
   },
   {
     // MismatchPS - High - 2
@@ -698,7 +748,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "2i",
+    item_id: 2,
+    condition: "i"
   },
   {
     // MismatchPS - High - 3
@@ -712,7 +763,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "3i",
+    item_id: 3,
+    condition: "i"
   },
   {
     // MismatchPS - High - 4
@@ -726,7 +778,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "4i",
+    item_id: 4,
+    condition: "i"
   },
   {
     // MismatchPS - High - 5
@@ -740,7 +793,8 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "5i",
+    item_id: 5,
+    condition: "i"
   },
   {
     // MismatchPS - High - 6
@@ -754,7 +808,819 @@ var item_list = [
     question: false,
     correct_answer: 1,
     item_list: null,
-    item_id: "6i",
+    item_id: 6,
+    condition: "i"
+  },
+  {
+    // Match - None - 
+    // Match - None - 7
+    s0: '<p class="trial-stimulus">_______ | ____ | _________ | ________ | _______</p>',
+    s1: '<p class="trial-stimulus">The cow | ____ | _________ | ________ | _______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | _________ | ________ | _______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | scratched | ________ | _______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | _________ | the bull | _______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | _________ | ________ | laughed</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "a"
+  },
+  {
+    // Match - None - 8
+    s0: '<p class="trial-stimulus">________ | ____ | ______ | _________ | ___</p>',
+    s1: '<p class="trial-stimulus">The pigs | ____ | ______ | _________ | ___</p>',
+    s2: '<p class="trial-stimulus">________ | that | ______ | _________ | ___</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | pushed | _________ | ___</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ______ | the goats | ___</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ______ | _________ | sat</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "a"
+  },
+  {
+    // Match - None - 9
+    s0: '<p class="trial-stimulus">________ | ____ | _______ | ________ | ____</p>',
+    s1: '<p class="trial-stimulus">The bird | ____ | _______ | ________ | ____</p>',
+    s2: '<p class="trial-stimulus">________ | that | _______ | ________ | ____</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | watched | ________ | ____</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _______ | the frog | ____</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _______ | ________ | sang</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "a"
+  },
+  {
+    // Match - None - 10
+    s0: '<p class="trial-stimulus">_________ | ____ | _____ | ____________ | ______</p>',
+    s1: '<p class="trial-stimulus">The ducks | ____ | _____ | ____________ | ______</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _____ | ____________ | ______</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | poked | ____________ | ______</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _____ | the chickens | ______</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _____ | ____________ | danced</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "a"
+  },
+  {
+    // Match - None - 11
+    s0: '<p class="trial-stimulus">____________ | ____ | _______ | _________ | ______</p>',
+    s1: '<p class="trial-stimulus">The elephant | ____ | _______ | _________ | ______</p>',
+    s2: '<p class="trial-stimulus">____________ | that | _______ | _________ | ______</p>',
+    s3: '<p class="trial-stimulus">____________ | ____ | smelled | _________ | ______</p>',
+    s4: '<p class="trial-stimulus">____________ | ____ | _______ | the hippo | ______</p>',
+    s5: '<p class="trial-stimulus">____________ | ____ | _______ | _________ | smiled</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "a"
+  },
+  {
+    // Match - None - 12
+    s0: '<p class="trial-stimulus">________ | ____ | ______ | _____________ | _______</p>',
+    s1: '<p class="trial-stimulus">The rats | ____ | ______ | _____________ | _______</p>',
+    s2: '<p class="trial-stimulus">________ | that | ______ | _____________ | _______</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | tapped | _____________ | _______</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ______ | the squirrels | _______</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ______ | _____________ | sneezed</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "a"
+  },
+  {
+    // Match - Low - 7
+    s0: '<p class="trial-stimulus">________ | ____ | _______ | _________ | _____</p>',
+    s1: '<p class="trial-stimulus">The cows | ____ | _______ | _________ | _____</p>',
+    s2: '<p class="trial-stimulus">________ | that | _______ | _________ | _____</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | scratch | _________ | _____</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _______ | the bulls | _____</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _______ | _________ | laugh</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "b"
+  },
+  {
+    // Match - Low - 8
+    s0: '<p class="trial-stimulus">_______ | ____ | ______ | ________ | ____</p>',
+    s1: '<p class="trial-stimulus">The pig | ____ | ______ | ________ | ____</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ______ | ________ | ____</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | pushes | ________ | ____</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ______ | the goat | ____</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ______ | ________ | sits</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "b"
+  },
+  {
+    // Match - Low - 9
+    s0: '<p class="trial-stimulus">_________ | ____ | _____ | _________ | ____</p>',
+    s1: '<p class="trial-stimulus">The birds | ____ | _____ | _________ | ____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _____ | _________ | ____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | watch | _________ | ____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _____ | the frogs | ____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _____ | _________ | sing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "b"
+  },
+  {
+    // Match - Low - 10
+    s0: '<p class="trial-stimulus">________ | ____ | _____ | ___________ | ______</p>',
+    s1: '<p class="trial-stimulus">The duck | ____ | _____ | ___________ | ______</p>',
+    s2: '<p class="trial-stimulus">________ | that | _____ | ___________ | ______</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | pokes | ___________ | ______</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _____ | the chicken | ______</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _____ | ___________ | dances</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "b"
+  },
+  {
+    // Match - Low - 11
+    s0: '<p class="trial-stimulus">_____________ | ____ | _____ | __________ | _____</p>',
+    s1: '<p class="trial-stimulus">The elephants | ____ | _____ | __________ | _____</p>',
+    s2: '<p class="trial-stimulus">_____________ | that | _____ | __________ | _____</p>',
+    s3: '<p class="trial-stimulus">_____________ | ____ | smell | __________ | _____</p>',
+    s4: '<p class="trial-stimulus">_____________ | ____ | _____ | the hippos | _____</p>',
+    s5: '<p class="trial-stimulus">_____________ | ____ | _____ | __________ | smile</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "b"
+  },
+  {
+    // Match - Low - 12
+    s0: '<p class="trial-stimulus">_______ | ____ | ____ | ____________ | _______</p>',
+    s1: '<p class="trial-stimulus">The rat | ____ | ____ | ____________ | _______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ____ | ____________ | _______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | taps | ____________ | _______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ____ | the squirrel | _______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ____ | ____________ | sneezes</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "b"
+  },
+  {
+    // Match - High - 7
+    s0: '<p class="trial-stimulus">_______ | ____ | _____________ | ________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The cow | ____ | _____________ | ________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_______ | that | _____________ | ________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | is scratching | ________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | _____________ | the bull | ___________</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | _____________ | ________ | is laughing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "c"
+  },
+  {
+    // Match - High - 8
+    s0: '<p class="trial-stimulus">________ | ____ | ___________ | _________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The pigs | ____ | ___________ | _________ | ___________</p>',
+    s2: '<p class="trial-stimulus">________ | that | ___________ | _________ | ___________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | are pushing | _________ | ___________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ___________ | the goats | ___________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ___________ | _________ | are sitting</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "c"
+  },
+  {
+    // Match - High - 9
+    s0: '<p class="trial-stimulus">________ | ____ | ___________ | ________ | __________</p>',
+    s1: '<p class="trial-stimulus">The bird | ____ | ___________ | ________ | __________</p>',
+    s2: '<p class="trial-stimulus">________ | that | ___________ | ________ | __________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | is watching | ________ | __________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ___________ | the frog | __________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ___________ | ________ | is singing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "c"
+  },
+  {
+    // Match - High - 10
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | ____________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The ducks | ____ | __________ | ____________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | ____________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | are poking | ____________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | the chickens | ___________</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | ____________ | are dancing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "c"
+  },
+  {
+    // Match - High - 11
+    s0: '<p class="trial-stimulus">____________ | ____ | ___________ | _________ | __________</p>',
+    s1: '<p class="trial-stimulus">The elephant | ____ | ___________ | _________ | __________</p>',
+    s2: '<p class="trial-stimulus">____________ | that | ___________ | _________ | __________</p>',
+    s3: '<p class="trial-stimulus">____________ | ____ | is smelling | _________ | __________</p>',
+    s4: '<p class="trial-stimulus">____________ | ____ | ___________ | the hippo | __________</p>',
+    s5: '<p class="trial-stimulus">____________ | ____ | ___________ | _________ | is smiling</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "c"
+  },
+  {
+    // Match - High - 12
+    s0: '<p class="trial-stimulus">________ | ____ | ___________ | _____________ | ____________</p>',
+    s1: '<p class="trial-stimulus">The rats | ____ | ___________ | _____________ | ____________</p>',
+    s2: '<p class="trial-stimulus">________ | that | ___________ | _____________ | ____________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | are tapping | _____________ | ____________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ___________ | the squirrels | ____________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ___________ | _____________ | are sneezing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "c"
+  },
+  {
+    // Mismatch: SP - None - 7
+    s0: '<p class="trial-stimulus">_______ | ____ | _________ | _________ | _______</p>',
+    s1: '<p class="trial-stimulus">The cow | ____ | _________ | _________ | _______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | _________ | _________ | _______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | scratched | _________ | _______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | _________ | the bulls | _______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | _________ | _________ | laughed</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "d"
+  },
+  {
+    // Mismatch: SP - None - 8
+    s0: '<p class="trial-stimulus">_______ | ____ | ______ | _________ | ___</p>',
+    s1: '<p class="trial-stimulus">The pig | ____ | ______ | _________ | ___</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ______ | _________ | ___</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | pushed | _________ | ___</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ______ | the goats | ___</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ______ | _________ | sat</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "d"
+  },
+  {
+    // Mismatch: SP - None - 9
+    s0: '<p class="trial-stimulus">________ | ____ | _______ | _________ | ____</p>',
+    s1: '<p class="trial-stimulus">The bird | ____ | _______ | _________ | ____</p>',
+    s2: '<p class="trial-stimulus">________ | that | _______ | _________ | ____</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | watched | _________ | ____</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _______ | the frogs | ____</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _______ | _________ | sang</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "d"
+  },
+  {
+    // Mismatch: SP - None - 10
+    s0: '<p class="trial-stimulus">________ | ____ | _____ | ____________ | ______</p>',
+    s1: '<p class="trial-stimulus">The duck | ____ | _____ | ____________ | ______</p>',
+    s2: '<p class="trial-stimulus">________ | that | _____ | ____________ | ______</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | poked | ____________ | ______</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _____ | the chickens | ______</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _____ | ____________ | danced</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "d"
+  },
+  {
+    // Mismatch: SP - None - 11
+    s0: '<p class="trial-stimulus">____________ | ____ | _______ | __________ | ______</p>',
+    s1: '<p class="trial-stimulus">The elephant | ____ | _______ | __________ | ______</p>',
+    s2: '<p class="trial-stimulus">____________ | that | _______ | __________ | ______</p>',
+    s3: '<p class="trial-stimulus">____________ | ____ | smelled | __________ | ______</p>',
+    s4: '<p class="trial-stimulus">____________ | ____ | _______ | the hippos | ______</p>',
+    s5: '<p class="trial-stimulus">____________ | ____ | _______ | __________ | smiled</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "d"
+  },
+  {
+    // Mismatch: SP - None - 12
+    s0: '<p class="trial-stimulus">_______ | ____ | ______ | _____________ | _______</p>',
+    s1: '<p class="trial-stimulus">The rat | ____ | ______ | _____________ | _______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ______ | _____________ | _______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | tapped | _____________ | _______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ______ | the squirrels | _______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ______ | _____________ | sneezed</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "d"
+  },
+  {
+    // Mismatch: SP - Low - 7
+    s0: '<p class="trial-stimulus">_______ | ____ | _________ | _________ | ______</p>',
+    s1: '<p class="trial-stimulus">The cow | ____ | _________ | _________ | ______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | _________ | _________ | ______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | scratches | _________ | ______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | _________ | the bulls | ______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | _________ | _________ | laughs</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "e"
+  },
+  {
+    // Mismatch: SP - Low - 8
+    s0: '<p class="trial-stimulus">_______ | ____ | ______ | _________ | ____</p>',
+    s1: '<p class="trial-stimulus">The pig | ____ | ______ | _________ | ____</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ______ | _________ | ____</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | pushes | _________ | ____</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ______ | the goats | ____</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ______ | _________ | sits</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "e"
+  },
+  {
+    // Mismatch: SP - Low - 9
+    s0: '<p class="trial-stimulus">________ | ____ | _______ | _________ | _____</p>',
+    s1: '<p class="trial-stimulus">The bird | ____ | _______ | _________ | _____</p>',
+    s2: '<p class="trial-stimulus">________ | that | _______ | _________ | _____</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | watches | _________ | _____</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _______ | the frogs | _____</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _______ | _________ | sings</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "e"
+  },
+  {
+    // Mismatch: SP - Low - 10
+    s0: '<p class="trial-stimulus">________ | ____ | _____ | ____________ | ______</p>',
+    s1: '<p class="trial-stimulus">The duck | ____ | _____ | ____________ | ______</p>',
+    s2: '<p class="trial-stimulus">________ | that | _____ | ____________ | ______</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | pokes | ____________ | ______</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _____ | the chickens | ______</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _____ | ____________ | dances</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "e"
+  },
+  {
+    // Mismatch: SP - Low - 11
+    s0: '<p class="trial-stimulus">____________ | ____ | ______ | __________ | ______</p>',
+    s1: '<p class="trial-stimulus">The elephant | ____ | ______ | __________ | ______</p>',
+    s2: '<p class="trial-stimulus">____________ | that | ______ | __________ | ______</p>',
+    s3: '<p class="trial-stimulus">____________ | ____ | smells | __________ | ______</p>',
+    s4: '<p class="trial-stimulus">____________ | ____ | ______ | the hippos | ______</p>',
+    s5: '<p class="trial-stimulus">____________ | ____ | ______ | __________ | smiles</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "e"
+  },
+  {
+    // Mismatch: SP - Low - 12
+    s0: '<p class="trial-stimulus">_______ | ____ | ____ | _____________ | _______</p>',
+    s1: '<p class="trial-stimulus">The rat | ____ | ____ | _____________ | _______</p>',
+    s2: '<p class="trial-stimulus">_______ | that | ____ | _____________ | _______</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | taps | _____________ | _______</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | ____ | the squirrels | _______</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | ____ | _____________ | sneezes</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "e"
+  },
+  {
+    // Mismatch: SP - High - 7
+    s0: '<p class="trial-stimulus">_______ | ____ | _____________ | _________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The cow | ____ | _____________ | _________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_______ | that | _____________ | _________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | is scratching | _________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | _____________ | the bulls | ___________</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | _____________ | _________ | is laughing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "f"
+  },
+  {
+    // Mismatch: SP - High - 8
+    s0: '<p class="trial-stimulus">_______ | ____ | __________ | _________ | __________</p>',
+    s1: '<p class="trial-stimulus">The pig | ____ | __________ | _________ | __________</p>',
+    s2: '<p class="trial-stimulus">_______ | that | __________ | _________ | __________</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | is pushing | _________ | __________</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | __________ | the goats | __________</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | __________ | _________ | is sitting</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "f"
+  },
+  {
+    // Mismatch: SP - High - 9
+    s0: '<p class="trial-stimulus">________ | ____ | ___________ | _________ | __________</p>',
+    s1: '<p class="trial-stimulus">The bird | ____ | ___________ | _________ | __________</p>',
+    s2: '<p class="trial-stimulus">________ | that | ___________ | _________ | __________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | is watching | _________ | __________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ___________ | the frogs | __________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ___________ | _________ | is singing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "f"
+  },
+  {
+    // Mismatch: SP - High - 10
+    s0: '<p class="trial-stimulus">________ | ____ | _________ | ____________ | __________</p>',
+    s1: '<p class="trial-stimulus">The duck | ____ | _________ | ____________ | __________</p>',
+    s2: '<p class="trial-stimulus">________ | that | _________ | ____________ | __________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | is poking | ____________ | __________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _________ | the chickens | __________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _________ | ____________ | is dancing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "f"
+  },
+  {
+    // Mismatch: SP - High - 11
+    s0: '<p class="trial-stimulus">____________ | ____ | ___________ | __________ | __________</p>',
+    s1: '<p class="trial-stimulus">The elephant | ____ | ___________ | __________ | __________</p>',
+    s2: '<p class="trial-stimulus">____________ | that | ___________ | __________ | __________</p>',
+    s3: '<p class="trial-stimulus">____________ | ____ | is smelling | __________ | __________</p>',
+    s4: '<p class="trial-stimulus">____________ | ____ | ___________ | the hippos | __________</p>',
+    s5: '<p class="trial-stimulus">____________ | ____ | ___________ | __________ | is smiling</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "f"
+  },
+  {
+    // Mismatch: SP - High - 12
+    s0: '<p class="trial-stimulus">_______ | ____ | __________ | _____________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The rat | ____ | __________ | _____________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_______ | that | __________ | _____________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_______ | ____ | is tapping | _____________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_______ | ____ | __________ | the squirrels | ___________</p>',
+    s5: '<p class="trial-stimulus">_______ | ____ | __________ | _____________ | is sneezing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "f"
+  },
+  {
+    // Mismatch: PS - None - 7
+    s0: '<p class="trial-stimulus">________ | ____ | _________ | ________ | _______</p>',
+    s1: '<p class="trial-stimulus">The cows | ____ | _________ | ________ | _______</p>',
+    s2: '<p class="trial-stimulus">________ | that | _________ | ________ | _______</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | scratched | ________ | _______</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _________ | the bull | _______</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _________ | ________ | laughed</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "g"
+  },
+  {
+    // Mismatch: PS - None - 8
+    s0: '<p class="trial-stimulus">________ | ____ | ______ | ________ | ___</p>',
+    s1: '<p class="trial-stimulus">The pigs | ____ | ______ | ________ | ___</p>',
+    s2: '<p class="trial-stimulus">________ | that | ______ | ________ | ___</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | pushed | ________ | ___</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ______ | the goat | ___</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ______ | ________ | sat</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "g"
+  },
+  {
+    // Mismatch: PS - None - 9
+    s0: '<p class="trial-stimulus">_________ | ____ | _______ | ________ | ____</p>',
+    s1: '<p class="trial-stimulus">The birds | ____ | _______ | ________ | ____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _______ | ________ | ____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | watched | ________ | ____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _______ | the frog | ____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _______ | ________ | sang</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "g"
+  },
+  {
+    // Mismatch: PS - None - 10
+    s0: '<p class="trial-stimulus">_________ | ____ | _____ | ___________ | ______</p>',
+    s1: '<p class="trial-stimulus">The ducks | ____ | _____ | ___________ | ______</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _____ | ___________ | ______</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | poked | ___________ | ______</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _____ | the chicken | ______</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _____ | ___________ | danced</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "g"
+  },
+  {
+    // Mismatch: PS - None - 11
+    s0: '<p class="trial-stimulus">_____________ | ____ | _______ | _________ | ______</p>',
+    s1: '<p class="trial-stimulus">The elephants | ____ | _______ | _________ | ______</p>',
+    s2: '<p class="trial-stimulus">_____________ | that | _______ | _________ | ______</p>',
+    s3: '<p class="trial-stimulus">_____________ | ____ | smelled | _________ | ______</p>',
+    s4: '<p class="trial-stimulus">_____________ | ____ | _______ | the hippo | ______</p>',
+    s5: '<p class="trial-stimulus">_____________ | ____ | _______ | _________ | smiled</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "g"
+  },
+  {
+    // Mismatch: PS - None - 12
+    s0: '<p class="trial-stimulus">________ | ____ | ______ | ____________ | _______</p>',
+    s1: '<p class="trial-stimulus">The rats | ____ | ______ | ____________ | _______</p>',
+    s2: '<p class="trial-stimulus">________ | that | ______ | ____________ | _______</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | tapped | ____________ | _______</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ______ | the squirrel | _______</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ______ | ____________ | sneezed</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "g"
+  },
+  {
+    // Mismatch: PS - Low - 7
+    s0: '<p class="trial-stimulus">________ | ____ | _______ | ________ | _____</p>',
+    s1: '<p class="trial-stimulus">The cows | ____ | _______ | ________ | _____</p>',
+    s2: '<p class="trial-stimulus">________ | that | _______ | ________ | _____</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | scratch | ________ | _____</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | _______ | the bull | _____</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | _______ | ________ | laugh</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "h"
+  },
+  {
+    // Mismatch: PS - Low - 8
+    s0: '<p class="trial-stimulus">________ | ____ | ____ | ________ | ___</p>',
+    s1: '<p class="trial-stimulus">The pigs | ____ | ____ | ________ | ___</p>',
+    s2: '<p class="trial-stimulus">________ | that | ____ | ________ | ___</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | push | ________ | ___</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ____ | the goat | ___</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ____ | ________ | sit</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "h"
+  },
+  {
+    // Mismatch: PS - Low - 9
+    s0: '<p class="trial-stimulus">_________ | ____ | _____ | ________ | ____</p>',
+    s1: '<p class="trial-stimulus">The birds | ____ | _____ | ________ | ____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | _____ | ________ | ____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | watch | ________ | ____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | _____ | the frog | ____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | _____ | ________ | sing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "h"
+  },
+  {
+    // Mismatch: PS - Low - 10
+    s0: '<p class="trial-stimulus">_________ | ____ | ____ | ___________ | _____</p>',
+    s1: '<p class="trial-stimulus">The ducks | ____ | ____ | ___________ | _____</p>',
+    s2: '<p class="trial-stimulus">_________ | that | ____ | ___________ | _____</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | poke | ___________ | _____</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | ____ | the chicken | _____</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | ____ | ___________ | dance</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "h"
+  },
+  {
+    // Mismatch: PS - Low - 11
+    s0: '<p class="trial-stimulus">_____________ | ____ | _____ | _________ | _____</p>',
+    s1: '<p class="trial-stimulus">The elephants | ____ | _____ | _________ | _____</p>',
+    s2: '<p class="trial-stimulus">_____________ | that | _____ | _________ | _____</p>',
+    s3: '<p class="trial-stimulus">_____________ | ____ | smell | _________ | _____</p>',
+    s4: '<p class="trial-stimulus">_____________ | ____ | _____ | the hippo | _____</p>',
+    s5: '<p class="trial-stimulus">_____________ | ____ | _____ | _________ | smile</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "h"
+  },
+  {
+    // Mismatch: PS - Low - 12
+    s0: '<p class="trial-stimulus">________ | ____ | ___ | ____________ | ______</p>',
+    s1: '<p class="trial-stimulus">The rats | ____ | ___ | ____________ | ______</p>',
+    s2: '<p class="trial-stimulus">________ | that | ___ | ____________ | ______</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | tap | ____________ | ______</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ___ | the squirrel | ______</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ___ | ____________ | sneeze</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "h"
+  },
+  {
+    // Mismatch: PS - High - 7
+    s0: '<p class="trial-stimulus">________ | ____ | ______________ | ________ | ____________</p>',
+    s1: '<p class="trial-stimulus">The cows | ____ | ______________ | ________ | ____________</p>',
+    s2: '<p class="trial-stimulus">________ | that | ______________ | ________ | ____________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | are scratching | ________ | ____________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ______________ | the bull | ____________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ______________ | ________ | are laughing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 7,
+    condition: "i"
+  },
+  {
+    // Mismatch: PS - High - 8
+    s0: '<p class="trial-stimulus">________ | ____ | ___________ | ________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The pigs | ____ | ___________ | ________ | ___________</p>',
+    s2: '<p class="trial-stimulus">________ | that | ___________ | ________ | ___________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | are pushing | ________ | ___________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ___________ | the goat | ___________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ___________ | ________ | are sitting</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 8,
+    condition: "i"
+  },
+  {
+    // Mismatch: PS - High - 9
+    s0: '<p class="trial-stimulus">_________ | ____ | ____________ | ________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The birds | ____ | ____________ | ________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_________ | that | ____________ | ________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | are watching | ________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | ____________ | the frog | ___________</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | ____________ | ________ | are singing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 9,
+    condition: "i"
+  },
+  {
+    // Mismatch: PS - High - 10
+    s0: '<p class="trial-stimulus">_________ | ____ | __________ | ___________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The ducks | ____ | __________ | ___________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_________ | that | __________ | ___________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_________ | ____ | are poking | ___________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_________ | ____ | __________ | the chicken | ___________</p>',
+    s5: '<p class="trial-stimulus">_________ | ____ | __________ | ___________ | are dancing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 10,
+    condition: "i"
+  },
+  {
+    // Mismatch: PS - High - 11
+    s0: '<p class="trial-stimulus">_____________ | ____ | ____________ | _________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The elephants | ____ | ____________ | _________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_____________ | that | ____________ | _________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_____________ | ____ | are smelling | _________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_____________ | ____ | ____________ | the hippo | ___________</p>',
+    s5: '<p class="trial-stimulus">_____________ | ____ | ____________ | _________ | are smiling</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 11,
+    condition: "i"
+  },
+  {
+    // Mismatch: PS - High - 12
+    s0: '<p class="trial-stimulus">________ | ____ | ___________ | ____________ | ____________</p>',
+    s1: '<p class="trial-stimulus">The rats | ____ | ___________ | ____________ | ____________</p>',
+    s2: '<p class="trial-stimulus">________ | that | ___________ | ____________ | ____________</p>',
+    s3: '<p class="trial-stimulus">________ | ____ | are tapping | ____________ | ____________</p>',
+    s4: '<p class="trial-stimulus">________ | ____ | ___________ | the squirrel | ____________</p>',
+    s5: '<p class="trial-stimulus">________ | ____ | ___________ | ____________ | are sneezing</p>',
+    item_type: "fill_item",
+    question: false,
+    correct_answer: 1,
+    item_list: null,
+    item_id: 12,
+    condition: "i"
   },
 ];
 
@@ -782,7 +1648,8 @@ var item_list = [
   //       </div>
   //     </div>
   //   </div>`,
-  //   correct_answer: "f",
+  //   correct_answer: "",
+  // condition: "f"
   //   item_list: "demo",
   //   item_id: 7,
   // },
@@ -800,7 +1667,8 @@ var item_list = [
   //   question: false,
   //   correct_answer: 1,
   //   item_list: null,
-  //   item_id: "1a",
+  //   item_id: 1,
+  // condition: "a"
   // },
   // {
   //   // Match - None - 2SS
@@ -814,7 +1682,8 @@ var item_list = [
   //   question: false,
   //   correct_answer: 1,
   //   item_list: null,
-  //   item_id: "2a",
+  //   item_id: 2,
+  // condition: "a"
   // },
 
    // {
@@ -829,7 +1698,8 @@ var item_list = [
   //   question: false,
   //   correct_answer: 1,
   //   item_list: null,
-  //   item_id: "1b",
+  //   item_id: 1,
+  // condition: "b"
   // },
 
     // {
@@ -844,7 +1714,8 @@ var item_list = [
   //   question: false,
   //   correct_answer: 1,
   //   item_list: null,
-  //   item_id: "2b",
+  //   item_id: 2,
+  // condition: "b"
   // },
 
     // {
@@ -859,7 +1730,8 @@ var item_list = [
   //   question: false,
   //   correct_answer: 1,
   //   item_list: null,
-  //   item_id: "1c",
+  //   item_id: 1,
+  // condition: "c"
   // },
   // {
   //   // Match - High - 2SS
@@ -873,5 +1745,6 @@ var item_list = [
   //   question: false,
   //   correct_answer: 1,
   //   item_list: null,
-  //   item_id: "2c",
+  //   item_id: 2,
+  // condition: "c"
   // },
