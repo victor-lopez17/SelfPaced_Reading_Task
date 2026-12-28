@@ -7,7 +7,6 @@
 <!-- Metadata -->
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -258,53 +257,12 @@
   // Practice Procedure
   var practice_procedure = {
     timeline: [trial, trial_question_node],
-    timeline_variables: [
-      {
-        s0: '<p class="trial-stimulus">_______ | ____ | _______ | _______ | ____</p>',
-        s1: '<p class="trial-stimulus">The cat | ____ | _______ | _______ | ____</p>',
-        s2: '<p class="trial-stimulus">_______ | that | _______ | _______ | ____</p>',
-        s3: '<p class="trial-stimulus">_______ | ____ | watches | _______ | ____</p>',
-        s4: '<p class="trial-stimulus">_______ | ____ | _______ | the dog | ____</p>',
-        s5: '<p class="trial-stimulus">_______ | ____ | _______ | _______ | eats</p>',
-        item_type: "pr_item",
-        question: false,
-        correct_answer: 0,
-        item_list: null,
-        item_id: null,
-        condition: null,
-      },
-      {
-        s0: '<p class="trial-stimulus">_________ | ____ | _________ | _____ | ______</p>',
-        s1: '<p class="trial-stimulus">The horse | ____ | _________ | _____ | ______</p>',
-        s2: '<p class="trial-stimulus">_________ | that | _________ | _____ | ______</p>',
-        s3: '<p class="trial-stimulus">_________ | ____ | the zebra | _____ | ______</p>',
-        s4: '<p class="trial-stimulus">_________ | ____ | _________ | kicks | ______</p>',
-        s5: '<p class="trial-stimulus">_________ | ____ | _________ | _____ | laughs</p>',
-        item_type: "pr_item",
-        question: `<div class='container trial-question'>
-            <h2 class='trial-question-header'>The horse is kicking the zebra</h2>
-            <div>
-              <div class='container'>
-                <h2 class='trial-question-answer'>True</h2>
-                <h2 class='trial-question-key'>F</h2>
-              </div>
-              <div class='container'>
-                <h2 class='trial-question-answer'>False</h2>
-                <h2 class='trial-question-key'>J</h2>
-              </div>
-            </div>
-          </div>`,
-        correct_answer: "j",
-        item_list: null,
-        item_id: null,
-        condition: null,
-      },
-    ],
+    timeline_variables: pr_list,
     repetitions: 1,
   };
   timeline.push(practice_procedure);
 
-  // Test Beginning
+  // Test Start
   var start_prompt = {
     type: jsPsychHtmlButtonResponse,
     simulation_options: {
@@ -443,7 +401,8 @@
       },
     },
   };
-
+  
+  // Running the Experiment
   jsPsych.run(timeline);
   // jsPsych.simulate(timeline, "data-only", simulation_options);
 </script>

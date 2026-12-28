@@ -812,7 +812,7 @@ var item_list = [
     condition: "i"
   },
   {
-    // Match - None - 
+    // Filler Items
     // Match - None - 7
     s0: '<p class="trial-stimulus">_______ | ____ | _________ | ________ | _______</p>',
     s1: '<p class="trial-stimulus">The cow | ____ | _________ | ________ | _______</p>',
@@ -1624,6 +1624,150 @@ var item_list = [
   },
 ];
 
+// Practice Items
+var pr_list = [
+  {
+    s0: '<p class="trial-stimulus">___________ | ____ | ____________ | ___________ | _________</p>',
+    s1: '<p class="trial-stimulus">The teacher | ____ | ____________ | ___________ | _________</p>',
+    s2: '<p class="trial-stimulus">___________ | gave | ____________ | ___________ | _________</p>',
+    s3: '<p class="trial-stimulus">___________ | ____ | the students | ___________ | _________</p>',
+    s4: '<p class="trial-stimulus">___________ | ____ | ____________ | their exams | _________</p>',
+    s5: '<p class="trial-stimulus">___________ | ____ | ____________ | ___________ | yesterday</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">__________ | ___ | ________ | ____________ | _________</p>',
+    s1: '<p class="trial-stimulus">My brother | ___ | ________ | ____________ | _________</p>',
+    s2: '<p class="trial-stimulus">__________ | put | ________ | ____________ | _________</p>',
+    s3: '<p class="trial-stimulus">__________ | ___ | the keys | ____________ | _________</p>',
+    s4: '<p class="trial-stimulus">__________ | ___ | ________ | on the table | _________</p>',
+    s5: '<p class="trial-stimulus">__________ | ___ | ________ | ____________ | carefully</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">___ | ____ | __________ | _____________ | _________</p>',
+    s1: '<p class="trial-stimulus">She | ____ | __________ | _____________ | _________</p>',
+    s2: '<p class="trial-stimulus">___ | sent | __________ | _____________ | _________</p>',
+    s3: '<p class="trial-stimulus">___ | ____ | her friend | _____________ | _________</p>',
+    s4: '<p class="trial-stimulus">___ | ____ | __________ | a long letter | _________</p>',
+    s5: '<p class="trial-stimulus">___ | ____ | __________ | _____________ | last week</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">____ | _______ | ___ | ____________ | ___________</p>',
+    s1: '<p class="trial-stimulus">They | _______ | ___ | ____________ | ___________</p>',
+    s2: '<p class="trial-stimulus">____ | elected | ___ | ____________ | ___________</p>',
+    s3: '<p class="trial-stimulus">____ | _______ | him | ____________ | ___________</p>',
+    s4: '<p class="trial-stimulus">____ | _______ | ___ | team captain | ___________</p>',
+    s5: '<p class="trial-stimulus">____ | _______ | ___ | ____________ | unanimously</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">________ | _______ | ___________ | ___________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The boss | _______ | ___________ | ___________ | ___________</p>',
+    s2: '<p class="trial-stimulus">________ | offered | ___________ | ___________ | ___________</p>',
+    s3: '<p class="trial-stimulus">________ | _______ | the manager | ___________ | ___________</p>',
+    s4: '<p class="trial-stimulus">________ | _______ | ___________ | a promotion | ___________</p>',
+    s5: '<p class="trial-stimulus">________ | _______ | ___________ | ___________ | in December</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">__ | _______ | _________ |_______ | ____________</p>',
+    s1: '<p class="trial-stimulus">We | _______ | _________ |_______ | ____________</p>',
+    s2: '<p class="trial-stimulus">__ | painted | _________ |_______ | ____________</p>',
+    s3: '<p class="trial-stimulus">__ | _______ | the walls |_______ | ____________</p>',
+    s4: '<p class="trial-stimulus">__ | _______ | _________ | yellow | ____________</p>',
+    s5: '<p class="trial-stimulus">__ | _______ | _________ | ______ | this morning</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">________ | ________ | __________ | ______ | ___________</p>',
+    s1: '<p class="trial-stimulus">The chef | ________ | __________ | ______ | ___________</p>',
+    s2: '<p class="trial-stimulus">________ | prepared | __________ | ______ | ___________</p>',
+    s3: '<p class="trial-stimulus">________ | ________ | the guests | ______ | ___________</p>',
+    s4: '<p class="trial-stimulus">________ | ________ | __________ | a meal | ___________</p>',
+    s5: '<p class="trial-stimulus">________ | ________ | __________ | ______ | at midnight</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">_________ | ______ | ________ | _____________ | _________</p>',
+    s1: '<p class="trial-stimulus">The storm | ______ | ________ | _____________ | _________</p>',
+    s2: '<p class="trial-stimulus">_________ | caused | ________ | _____________ | _________</p>',
+    s3: '<p class="trial-stimulus">_________ | ______ | the city | _____________ | _________</p>',
+    s4: '<p class="trial-stimulus">_________ | ______ | ________ | severe damage | _________</p>',
+    s5: '<p class="trial-stimulus">_________ | ______ | ________ | _____________ | overnight</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">_________ | ______ | __________ | ____________ | ___________</p>',
+    s1: '<p class="trial-stimulus">The judge | ______ | __________ | ____________ | ___________</p>',
+    s2: '<p class="trial-stimulus">_________ | handed | __________ | ____________ | ___________</p>',
+    s3: '<p class="trial-stimulus">_________ | ______ | the lawyer | ____________ | ___________</p>',
+    s4: '<p class="trial-stimulus">_________ | ______ | __________ | the document | ___________</p>',
+    s5: '<p class="trial-stimulus">_________ | ______ | __________ | ____________ | immediately</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+  {
+    s0: '<p class="trial-stimulus">_____________ | ____ | __ | _____________ | _________</p>',
+    s1: '<p class="trial-stimulus">Our neighbors | ____ | __ | _____________ | _________</p>',
+    s2: '<p class="trial-stimulus">_____________ | sold | __ | _____________ | _________</p>',
+    s3: '<p class="trial-stimulus">_____________ | ____ | us | _____________ | _________</p>',
+    s4: '<p class="trial-stimulus">_____________ | ____ | __ | their old car | _________</p>',
+    s5: '<p class="trial-stimulus">_____________ | ____ | __ | _____________ | on Sunday</p>',
+    item_type: "pr_item",
+    question: false,
+    correct_answer: 0,
+    item_list: null,
+    item_id: null,
+    condition: null,
+  },
+]
+
 // EXTRAS - Question template
   // {
   //   s0: '<p class="trial-stimulus">________ | ____ | ____ | ________ | ___</p>',
@@ -1652,6 +1796,33 @@ var item_list = [
   // condition: "f"
   //   item_list: "demo",
   //   item_id: 7,
+  // },
+
+  //   {
+  //   s0: '<p class="trial-stimulus">_________ | ____ | _________ | _____ | ______</p>',
+  //   s1: '<p class="trial-stimulus">The horse | ____ | _________ | _____ | ______</p>',
+  //   s2: '<p class="trial-stimulus">_________ | that | _________ | _____ | ______</p>',
+  //   s3: '<p class="trial-stimulus">_________ | ____ | the zebra | _____ | ______</p>',
+  //   s4: '<p class="trial-stimulus">_________ | ____ | _________ | kicks | ______</p>',
+  //   s5: '<p class="trial-stimulus">_________ | ____ | _________ | _____ | laughs</p>',
+  //   item_type: "pr_item",
+  //   question: `<div class='container trial-question'>
+  //       <h2 class='trial-question-header'>The horse is kicking the zebra</h2>
+  //       <div>
+  //         <div class='container'>
+  //           <h2 class='trial-question-answer'>True</h2>
+  //           <h2 class='trial-question-key'>F</h2>
+  //         </div>
+  //         <div class='container'>
+  //           <h2 class='trial-question-answer'>False</h2>
+  //           <h2 class='trial-question-key'>J</h2>
+  //         </div>
+  //       </div>
+  //     </div>`,
+  //   correct_answer: "j",
+  //   item_list: null,
+  //   item_id: null,
+  //   condition: null,
   // },
 
 // EXTRAS - Extra Match Items
