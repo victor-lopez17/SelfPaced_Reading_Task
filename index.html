@@ -59,7 +59,7 @@
   var fullscreen = {
     type: jsPsychFullscreen,
     message: `<div class='container'>
-        <p>The experiment will switch to <b>full screen mode</b> when you press the button below.</p>
+        <p>The experiment will switch to <b>full screen mode</b> when you click on the button below.</p>
       </div>`,
     fullscreen_mode: true,
   };
@@ -103,10 +103,9 @@
           <video src="./common/img/keyboard_animation.mp4" type="video/mp4" autoplay loop muted preload="auto"></video>
         </div>
 
-        <p>By the end of some of the sentences, you will be asked to <b>answer a question</b> on the sentence you just read by pressing either <b>F</b> or <b>J</b>. You will have limited time to answer, so make sure to <b>to understand</b> what you read!</p>
+        <p>By the end of some of the sentences, you will be asked to <b>answer a question</b> on the sentence you just read by pressing either <b>F</b> or <b>J</b>. You will have <b>limited time</b> to answer, so make sure to understand what you read!</p>
 
         <p>Once you have finished reading a sentence and you have answered its question, if any, the next one will appear. This will repeat until the test is done.</p>
-
 
         <svg class="instructions-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path id="instructions-arrow1" d="m7 6 5 5 5-5"/><path id="instructions-arrow2" d="m7 13 5 5 5-5"/></svg>
 
@@ -254,7 +253,7 @@
     conditional_function: question_condition,
   };
 
-  // Practice Procedure
+   // Practice Procedure
   var practice_procedure = {
     timeline: [trial, trial_question_node],
     timeline_variables: pr_list,
@@ -271,7 +270,7 @@
     stimulus: `<div class='container'>
         <h1>Practice is Over!</h1>
         <p>Now, you will start the test. Remember to <b>to read and understand</b> each sentence.</p>
-        <p>Press the button below to begin.</p>
+        <p>Click on the button below to begin.</p>
       </div>`,
     choices: ["Begin"],
     button_html: (choice) => `<div class='button'>${choice}

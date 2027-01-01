@@ -1,10 +1,8 @@
 # Self Paced Reading Task
 
-## ⚠️ _THE TASK STILL LACKS QUESTION TRIALS AND RANDOMIZATION OF ITEMS_ ⚠️
-
 ## 1. Description
 
-This is a **self-paced reading task**, an experimental test commonly used for sentence processing.
+This is a **self-paced reading task**, an experimental test commonly used for research on sentence processing.
 
 These typically work with a moving window paradigm, by which only one segment of the target structure is shown at a time. The participants are asked to press, in this case, space bar to show the next segment and progress through the task.
 
@@ -20,9 +18,8 @@ As mentioned previously, this self-paced reading task is aimed at answering two 
 
 ## 3. Installation and Usage
 
-There are two ways of running the experiment. 
 ### No Download
-If you do not want access to the source code, just click on [this link](https://victor-lopez17.github.io/SelfPaced_Reading_Task/). Press "o" to download the .csv file with the results once the task has finished. 
+If you do not want access to the source code, just click on [this link](https://victor-lopez17.github.io/SelfPaced_Reading_Task/). Press "o" to download the .csv file with the results once the task has ended. 
 
 ### With Download
 Here are the steps for installing and running the task:
@@ -31,7 +28,7 @@ Here are the steps for installing and running the task:
 2. Download the zip file called _Source code_.
 3. Unzip the file and save the contents to your preferred destination.
 4. Right-click on the file named _index.html_, select _Open with..._ and then select _Google Chrome_. The task should now open on your browser and you should be able to proceed.
-5. Once the task has finished, press "o" to download the data locally.
+5. Once the task has ended, press "o" to download the data locally.
 
 ⚠️ **_Either way, it is strongly recommended to run the experiment on Google Chrome, as other web browsers might render it differently and cause visual artifacts, or worse._**
 
